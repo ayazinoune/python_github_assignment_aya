@@ -4,4 +4,4 @@ A short Python program that asks how many hours you worked today and estimates y
 python3 app.py
 # Example Interaction
 Enter hours worked today: 6
-You are on track to work 42 hours this week. 
+You are on track to work 30 hours this week. 
